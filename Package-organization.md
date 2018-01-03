@@ -4,11 +4,13 @@
 * **`respsim`** Random Dichotomous Responses
 
 ### Data management
-* **`likert.counts`** Likert Scale Frequencies
-* **`entropy`** Entropy Index
 * **`normalize`** Vector Rescaling
 * **`reverse`** Item Reversing
 * **`write.fwf`** Export Data in a Fixed-Width Format
+
+### Data description
+* **`likert.counts`** Likert Scale Frequencies
+* **`entropy`** Entropy Index
 
 ### Data visualization
 * **`bubble.plot`** Bubble Plot
