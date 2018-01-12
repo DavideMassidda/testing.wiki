@@ -26,7 +26,7 @@
 * **`cronbach.alpha`** Cronbach's alpha
 * **`cronbach.strata`** Stratified Cronbach's alpha
 * **`reliability`** Internal Consistency Reliability
-* **`split.half`** Split-half reliability
+* **`split.half`** Split-Half Reliability
 
 ### Content validity
 * **`parallel`** Parallel Analysis
