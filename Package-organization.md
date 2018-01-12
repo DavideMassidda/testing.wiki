@@ -3,7 +3,7 @@
 * **`item.split`** Split Items
 
 ### Data simulation
-* **`respsim`** Random Responses for Attitude Tests
+* **`sim.attitude`** Random Responses for Attitude Tests
 
 ### Data management
 * **`normalize`** Vector Rescaling
