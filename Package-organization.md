@@ -1,54 +1,61 @@
 ### Items development
-* **`item.shuffle`** Item Shuffling
-* **`item.split`** Split Items
+* **`item.shuffle`** Item shuffling.
+* **`item.split`** Split items.
 
 ### Data simulation
-* **`sim.attitude`** Random Responses for Attitude Tests
+* **`sim.attitude`** Random responses for attitude tests.
 
 ### Data management
-* **`normalize`** Vector Rescaling
-* **`reverse`** Item Reversing
-* **`write.fwf`** Export Data in a Fixed-Width Format
+* **`normalize`** Vector rescaling.
+* **`reverse`** Item reversing.
+* **`write.fwf`** Export data in a fixed-width format.
 
 ### Data description
-* **`likert.counts`** Likert Scale Frequencies
-* **`entropy`** Entropy Index
+* **`likert.counts`** Likert scale frequencies.
+* **`entropy`** Entropy index.
 
 ### Data visualization
-* **`bubble.plot`** Bubble Plot
+* **`bubble.plot`** Bubble plot.
 
 ### Missing data
-* **`knn.impute`** Missing Data Replacement by k-Nearest Neighbour
-* **`na.impute`** Missing Data Imputation
+* **`knn.impute`** Missing data replacement by k-nearest neighbour.
+* **`na.impute`** Missing data imputation.
 
 ### Reliability
-* **`kr20`** Kuder–Richardson Formula 20
-* **`cronbach.alpha`** Cronbach's alpha
-* **`cronbach.strata`** Stratified Cronbach's alpha
-* **`reliability`** Internal Consistency Reliability
-* **`split.half`** Split-Half Reliability
+* **`kr20`** Kuder–Richardson formula 20.
+* **`cronbach.alpha`** Cronbach's alpha.
+* **`cronbach.strata`** Stratified Cronbach's alpha.
+* **`reliability`** Internal consistency reliability.
+* **`split.half`** Split-half reliability.
 
 ### Content validity
-* **`parallel`** Parallel Analysis
-
-### Standard scores
-* **`stdscore`** From Raw Scores to Standard Scores
-* **`rawscore`** From Standard Scores to Raw Scores
-* **`std2perc`** Standard Scores Conversion
-* **`perc2std`** Percentile Conversion
-* **`prank`** Percentile Rank
-
-### Normative tables
-* **`rollup`** Score Intervals
-* **`explode`** Score Explosion
-* **`implode`** Score Implosion
-* **`integer.round`** Rounding of Numbers
-* **`is.continuous`** Continuous Vectors
-* **`is.monotonic`** Monotonic Vectors
+* **`parallel`** Parallel analysis.
 
 ### ROC Analysis
-* **`roc.curve`** ROC Curve
-* **`roc.table`** Receiver Operating Characteristic
+* **`roc.curve`** ROC curve.
+* **`roc.table`** Sentitivity and specificity of a test.
+
+### Standard scores
+* **`stdscore`** From raw scores to standard scores.
+* **`rawscore`** From standard scores to raw scores.
+* **`std2perc`** Standard scores conversion.
+* **`perc2std`** Percentile conversion.
+* **`prank`** Percentile rank.
+
+### Normative tables
+* **`rollup`** Score intervals.
+* **`explode`** Score explosion.
+* **`implode`** Score implosion.
+* **`integer.round`** Rounding of numbers.
+* **`is.continuous`** Check for continuous vectors.
+* **`is.monotonic`** Check for monotonic vectors.
+
+### Rounding of Numbers
+* **`integer.round`**
+* **`decimal.floor`**
+* **`decimal.ceiling`**
+* **`integer.floor`**
+* **`integer.ceiling`**
 
 ### Data sets
-* **`drive`** Secure Drive Project
+* **`drive`** Secure drive project.
