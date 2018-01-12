@@ -1,7 +1,9 @@
-### Building questionnaires
+### Items development
 * **`item.shuffle`** Item Shuffling
 * **`item.split`** Split Items
-* **`respsim`** Random Dichotomous Responses
+
+### Data simulation
+* **`respsim`** Random Responses for Attitude Tests
 
 ### Data management
 * **`normalize`** Vector Rescaling
