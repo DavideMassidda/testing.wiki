@@ -33,7 +33,7 @@
 
 ### ROC Analysis
 * **`roc.curve`** ROC curve.
-* **`roc.table`** Sentitivity and specificity of a test.
+* **`roc.table`** Receiver Operating Characteristic.
 
 ### Standard scores
 * **`stdscore`** From raw scores to standard scores.
@@ -51,11 +51,11 @@
 * **`is.monotonic`** Check for monotonic vectors.
 
 ### Rounding of Numbers
-* **`integer.round`**
-* **`decimal.floor`**
-* **`decimal.ceiling`**
-* **`integer.floor`**
-* **`integer.ceiling`**
+* **`integer.round`** Conversion from decimal to integer.
+* **`decimal.floor`** Round a decimal number to the nearest floor for a given decimal position.
+* **`decimal.ceiling`** Round a decimal number to the nearest ceiling for a given decimal position.
+* **`integer.floor`** Round a decimal number to the nearest integer floor.
+* **`integer.ceiling`** Round a decimal number to the nearest integer ceiling.
 
 ### Data sets
 * **`drive`** Secure drive project.
