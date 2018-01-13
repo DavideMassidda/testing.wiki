@@ -1,5 +1,3 @@
-## Motivazione
-
 _testing_ è una collezione di funzioni R per la messa a punto di strumenti psicometrici. _testing_ non è sostitutivo di altri più celebri pacchetti, come [_psych_](https://cran.r-project.org/web/packages/psych/index.html) (dal quale dipende), ma va considerato come una loro integrazione.
 
 Il pacchetto nasce dall’esigenza personale dell’autore di raccogliere in un unico repository le funzioni R di uso più comune nella sua pratica quotidiana. Le funzioni che il pacchetto mette a disposizione risultano quindi piuttosto eterogenee, ma sono tutte accomunate dal fatto che possono tornare utili in una qualche fase del processo di costruzione di uno strumento psicometrico.
