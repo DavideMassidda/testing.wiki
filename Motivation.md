@@ -6,4 +6,4 @@ Alcune delle funzioni incluse nel pacchetto sono presenti sotto altre forme anch
 
 Nato da una disordinata raccolta di comandi sparsi all’interno di una moltitudine di script, nel corso del tempo il pacchetto è stato rifinito, compiendo un grosso sforzo per ottimizzare le funzioni e uniformarne lo stile. Sotto questo punto di vista, il pacchetto deve ancora maturare e in futuro sarà probabilmente sottoposto ad altre visioni, ma meno pesanti rispetto al passato.
 
-Per qualsiasi genere di richiesta o segnalazione, puoi aprire un _issue_ nell’apposita sezione oppure puoi scrivere personalmente all’autore, che puoi contattare anche qualora volessi entrare a far parte del progetto come sviluppatore o per rimanere aggiornato sugli sviluppi del pacchetto (_davide.massidda_ [at] _gmail.com_).
+Per qualsiasi genere di richiesta o segnalazione, puoi aprire un _issue_ nell’apposita sezione oppure puoi scrivere personalmente all’autore, che puoi contattare anche qualora volessi entrare a far parte del progetto come sviluppatore o per rimanere aggiornato sull'evoluzione pacchetto (_davide.massidda_ [at] _gmail.com_).
