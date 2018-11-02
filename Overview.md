@@ -1,4 +1,10 @@
-### Items development
+### Management of ages
+* **`age.character`** Age Conversion: from Numeric to Character.
+* **`age.completed`** Age Calculation.
+* **`age.numeric`** Age Conversion: from Character to Numeric.
+* **`age.segment`** Age Segmentation.
+
+### Development of test items
 * **`item.shuffle`** Item shuffling.
 * **`item.split`** Split items.
 
@@ -25,8 +31,12 @@
 * **`kr20`** Kuder–Richardson formula 20.
 * **`cronbach.alpha`** Cronbach's alpha.
 * **`cronbach.strata`** Stratified Cronbach's alpha.
-* **`reliability`** Internal consistency reliability.
+* **`average.r`** Average reliability coefficient.
+* **`fisher.z`** Fisher's z transformation.
+* **`invfisher.z`** Fisher's z transformation.
+* **`dropitem`** Internal consistency reliability.
 * **`split.half`** Split-half reliability.
+* **`se.measure`** Standard error of measurement.
 
 ### Content validity
 * **`parallel`** Parallel analysis.
