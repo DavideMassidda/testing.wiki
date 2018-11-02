@@ -19,6 +19,7 @@
 ### Data description
 * **`likert.counts`** Likert scale frequencies.
 * **`entropy`** Entropy index.
+* **`se.measure`** Standard error of measurement.
 
 ### Data visualization
 * **`bubble.plot`** Bubble plot.
@@ -36,7 +37,6 @@
 * **`invfisher.z`** Fisher's z transformation.
 * **`dropitem`** Internal consistency reliability.
 * **`split.half`** Split-half reliability.
-* **`se.measure`** Standard error of measurement.
 
 ### Content validity
 * **`parallel`** Parallel analysis.
